@@ -7,8 +7,6 @@ import android.database.sqlite.SQLiteOpenHelper
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
-
-// Base de datos compartida: MainActivity guarda las mediciones y Historial las lee
 class BaseDatos(context: Context) : SQLiteOpenHelper(context, "medidor.db", null, 1) {
 
     override fun onCreate(db: SQLiteDatabase) {
